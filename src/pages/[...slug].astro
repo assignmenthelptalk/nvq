@@ -1,4 +1,5 @@
 ---
+import WhatsAppButton from '../components/WhatsAppButton.astro';
 /**
  * [...slug].astro
  * Dynamic route for all inner service/qualification pages.
@@ -98,6 +99,7 @@ const canonicalUrl = `${meta.siteUrl}/${page.slug}/`;
   </head>
   <body>
     <ServicePage page={page} config={config} rawHtml={rawHtml} />
+    <WhatsAppButton />
     <!--Start of Tawk.to Script-->
     <script is:inline type="text/javascript">
       var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();

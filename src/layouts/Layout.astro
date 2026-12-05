@@ -1,4 +1,6 @@
 ---
+import WhatsAppButton from '../components/WhatsAppButton.astro';
+
 interface Props {
   title: string;
   description: string;
@@ -34,6 +36,7 @@ const allVars = `${cssVars}; --font-family: ${fontFamily}`;
   </head>
   <body>
     <slot />
+    <WhatsAppButton />
     <!--Start of Tawk.to Script-->
     <script is:inline type="text/javascript">
       var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
