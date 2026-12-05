@@ -56,7 +56,7 @@ export async function getStaticPaths() {
     const data: ContentData = JSON.parse(raw);
     pages = data.pages ?? [];
   } catch {
-    // content.json not yet generated — skip inner pages for this build
+    // content.json not yet generated, skip inner pages for this build
   }
 
   return pages.map((page) => {
