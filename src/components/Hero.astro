@@ -52,13 +52,21 @@ const {
         ))}
       </div>
     </div>
-    <div class="hero__visual" aria-hidden="true">
-      <div class="hero__card hero__card--1">
-        <span class="hero__card-icon">🎓</span>
-        <strong>Distinction Grade</strong>
-        <span>ATHE Level 5 CX</span>
+    <div class="hero__visual">
+      <img
+        class="hero__image"
+        src="/hero-nvq-assignment-help.webp"
+        alt="An NVQ assessor observing a care worker supporting a resident in a care home lounge"
+        width="960"
+        height="1192"
+        fetchpriority="high"
+      />
+      <div class="hero__card hero__card--1" aria-hidden="true">
+        <span class="hero__card-icon">✅</span>
+        <strong>Portfolio Signed Off</strong>
+        <span>Every criterion mapped</span>
       </div>
-      <div class="hero__card hero__card--2">
+      <div class="hero__card hero__card--2" aria-hidden="true">
         <span class="hero__card-icon">⭐</span>
         <strong>4.9/5 Rating</strong>
         <span>5,000+ students</span>
@@ -179,19 +187,26 @@ const {
     font-weight: 800;
   }
 
-  /* Visual / decorative right column */
+  /* Visual right column */
   .hero__visual {
     position: relative;
-    display: flex;
-    flex-direction: column;
-    gap: 1.25rem;
-    align-items: flex-start;
-    padding: 2rem;
+    max-width: 460px;
+    margin-left: auto;
+  }
+
+  .hero__image {
+    position: relative;
+    z-index: 1;
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 1.5rem;
+    box-shadow: 0 20px 40px -12px rgba(37, 89, 224, 0.25);
   }
 
   .hero__blob {
     position: absolute;
-    inset: -10% -5%;
+    inset: -8% -10%;
     background: radial-gradient(ellipse at 60% 40%, var(--color-accent-light) 0%, transparent 70%);
     border-radius: 50%;
     z-index: 0;
@@ -199,17 +214,26 @@ const {
   }
 
   .hero__card {
-    position: relative;
-    z-index: 1;
+    position: absolute;
+    z-index: 2;
     background: var(--color-bg-white);
     border: 1px solid var(--color-border-light);
     border-radius: 1rem;
-    padding: 1.25rem 1.5rem;
+    padding: 0.875rem 1.125rem;
     display: flex;
     flex-direction: column;
-    gap: 0.25rem;
-    box-shadow: 0 4px 24px rgba(27, 43, 75, 0.08);
-    min-width: 200px;
+    gap: 0.125rem;
+    box-shadow: 0 8px 24px rgba(17, 24, 39, 0.14);
+  }
+
+  .hero__card--1 {
+    top: 1.25rem;
+    left: -2rem;
+  }
+
+  .hero__card--2 {
+    bottom: 1.5rem;
+    right: -1.5rem;
   }
 
   .hero__card strong {
@@ -228,10 +252,6 @@ const {
     margin-bottom: 0.25rem;
   }
 
-  .hero__card--2 {
-    align-self: flex-end;
-  }
-
   @media (max-width: 900px) {
     .hero__inner {
       grid-template-columns: 1fr;
@@ -239,7 +259,16 @@ const {
     }
 
     .hero__visual {
-      display: none;
+      margin: 0 auto;
+      max-width: 380px;
+    }
+
+    .hero__card--1 {
+      left: 0.5rem;
+    }
+
+    .hero__card--2 {
+      right: 0.5rem;
     }
   }
 
