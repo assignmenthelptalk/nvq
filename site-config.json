@@ -4,30 +4,30 @@
     "siteDescription": "Professional NVQ portfolio evidence help for Level 1–5 students. Reflective accounts, personal statements, witness testimony guidance. Trusted by 10,000+ candidates.",
     "siteUrl": "https://nvq-assignment-help.co.uk",
     "faviconPath": "/favicon.ico",
-    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    "googleFontsUrl": ""
   },
   "colors": {
-    "primary": "#134E4A",
-    "primaryDark": "#0C3633",
-    "accent": "#EA580C",
-    "accentDark": "#C2460A",
-    "accentLight": "#FFEDD5",
+    "primary": "#111827",
+    "primaryDark": "#0B1220",
+    "accent": "#2559E0",
+    "accentDark": "#204CBE",
+    "accentLight": "#EFF4FF",
     "gold": "#F59E0B",
     "goldDark": "#D97706",
-    "textBase": "#1A1A2E",
+    "textBase": "#4B5563",
     "textMuted": "#6B7280",
     "bgWhite": "#FFFFFF",
     "bgLight": "#F3F4F6",
-    "bgDark": "#134E4A",
-    "borderLight": "#E5E7EB",
+    "bgDark": "#111827",
+    "borderLight": "#E2E8F0",
     "starColor": "#F59E0B",
     "white": "#FFFFFF"
   },
   "typography": {
-    "fontFamily": "'Inter', sans-serif"
+    "fontFamily": "system-ui, -apple-system, \"Segoe UI\", sans-serif"
   },
   "header": {
-    "logoText": "NVQ Help",
+    "logoText": "NVQ Assignment Help",
     "logoHref": "/",
     "navLinks": [
       { "label": "Services", "href": "#services" },
@@ -41,9 +41,9 @@
     }
   },
   "hero": {
-    "headingLine1": "Expert",
-    "headingHighlight": "NVQ Portfolio Help",
-    "headingLine3": "For Every Level",
+    "headingLine1": "",
+    "headingHighlight": "NVQ Assignment Help",
+    "headingLine3": "",
     "subtext": "Struggling with NVQ portfolio evidence, reflective accounts, or personal statements? Our NVQ specialists deliver competency-aligned evidence that meets assessor requirements across all levels.",
     "primaryCta": {
       "label": "Get Your Portfolio Done",
@@ -457,7 +457,7 @@
     }
   },
   "footer": {
-    "logoText": "NVQ Help",
+    "logoText": "NVQ Assignment Help",
     "description": "The UK's largest NVQ portfolio evidence specialist. Trusted by 10,000+ candidates across all levels and subjects.",
     "columns": [
       {

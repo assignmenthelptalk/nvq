@@ -40,8 +40,9 @@ const { logoText, logoHref, navLinks, ctaButton } = Astro.props;
     position: sticky;
     top: 0;
     z-index: 100;
-    background-color: var(--color-primary);
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    background-color: var(--color-bg-white);
+    border-bottom: 1px solid var(--color-border-light);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
   }
 
   .header__inner {
@@ -55,7 +56,7 @@ const { logoText, logoHref, navLinks, ctaButton } = Astro.props;
   .header__logo {
     font-size: 1.25rem;
     font-weight: 800;
-    color: var(--color-white);
+    color: var(--color-accent);
     white-space: nowrap;
     letter-spacing: -0.02em;
   }
@@ -73,7 +74,7 @@ const { logoText, logoHref, navLinks, ctaButton } = Astro.props;
   }
 
   .header__nav-link {
-    color: rgba(255, 255, 255, 0.85);
+    color: var(--color-primary);
     font-size: 0.9375rem;
     font-weight: 500;
     padding: 0.375rem 0.75rem;
@@ -82,8 +83,8 @@ const { logoText, logoHref, navLinks, ctaButton } = Astro.props;
   }
 
   .header__nav-link:hover {
-    color: var(--color-white);
-    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--color-accent);
+    background-color: var(--color-accent-light);
   }
 
   .header__cta {

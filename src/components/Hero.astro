@@ -34,9 +34,9 @@ const {
   <div class="container hero__inner">
     <div class="hero__content">
       <h1 class="hero__heading">
-        <span class="hero__heading-line">{headingLine1}</span>
+        {headingLine1 && <span class="hero__heading-line">{headingLine1}</span>}
         <span class="hero__heading-highlight">{headingHighlight}</span>
-        <span class="hero__heading-line">{headingLine3}</span>
+        {headingLine3 && <span class="hero__heading-line">{headingLine3}</span>}
       </h1>
       <p class="hero__subtext">{subtext}</p>
       <div class="hero__ctas">
@@ -70,7 +70,7 @@ const {
 
 <style>
   .hero {
-    background-color: var(--color-bg-white);
+    background: linear-gradient(135deg, var(--color-accent-light) 0%, var(--color-bg-white) 100%);
     padding: 5rem 0 4rem;
     overflow: hidden;
   }
