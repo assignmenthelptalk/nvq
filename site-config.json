@@ -236,7 +236,179 @@
     ]
   },
   "faq": {
+    "sectionId": "faq",
     "heading": "Frequently Asked Questions",
+    "subheading": "Quick answers on NVQ assessment, levels, cost, certificates and checking your qualifications.",
+    "categories": [
+      {
+        "id": "getting-started",
+        "label": "Getting Started",
+        "items": [
+          {
+            "question": "What is an NVQ assessment?",
+            "answer": "An NVQ assessment is how your skills at work get checked and proved. NVQ stands for National Vocational Qualification. You do not sit one big exam. Instead, you show an assessor that you can do your job well. The assessor watches you work, which is called an observation. They read your written work, look at things you have made, and talk with you about your job. They may ask questions to see that you know why you do things a certain way. People at work can write witness statements for you too. All of this proof goes into a portfolio and is matched to each unit and its criteria. When every unit is signed off as complete, you pass the NVQ."
+          },
+          {
+            "question": "How can I start my assignment?",
+            "answer": "Start by reading the unit and its criteria slowly. The criteria tell you exactly what the assessor wants to see. Next, write a short list of the questions you must answer. Then think about your real job. Which tasks have you done that fit each question? Write down the dates, the people you worked with and what happened. Make a simple plan with a deadline for each part, and begin with the easiest one so you build speed. Write in your own words and use real examples from work. If a word or a criterion is not clear, ask your assessor before you write too much. Finally, read the work out loud and check that every criterion has an answer."
+          },
+          {
+            "question": "What are two types of assignments?",
+            "answer": "For an NVQ, the two main types are knowledge assignments and practical assignments. A knowledge assignment is written work. It shows that you understand the rules, the reasons and the theory behind your job. It may be a set of short questions, a reflective account or a small report. A practical assignment shows what you can actually do at work. The proof can be an observation by your assessor, a witness statement, photos or documents from real tasks, or a talk about your work. Most NVQ units need both types. The knowledge side shows you know why you do something, and the practical side shows that you can really do it. Together they prove you are competent in the role."
+          },
+          {
+            "question": "How to complete an NVQ?",
+            "answer": "First, find a training provider and make sure you have a job or a work placement, because most NVQs are judged in a real workplace. Your provider gives you an assessor. Together you go through the units and plan what evidence you need. Over the following months you do your normal work while your assessor watches you, and you collect proof such as work products, witness statements and written answers. You finish the knowledge questions too. Keep your portfolio tidy and match each piece of proof to a criterion. Your assessor signs off each unit when it is complete. A quality checker, called an internal verifier, then samples the work. When everything is approved, the awarding body issues your certificate."
+          },
+          {
+            "question": "Can I do an NVQ at home?",
+            "answer": "Mostly no, because an NVQ proves that you can do a job, so you need to be doing that job somewhere. The practical part has to be shown in a real workplace, a work placement, or sometimes a realistic setting arranged by your provider. Volunteering can count in some subjects. The knowledge part is different. You can study and write your answers at home, and many providers let you upload work online. Some assessors watch your work over a video call, but only when the provider and the awarding body allow it. If you have no job at all, ask a training provider about placements before you pay for a course, so you know the plan will work for you."
+          },
+          {
+            "question": "Can I do an NVQ online?",
+            "answer": "Parts of it, yes. The learning and written work can be done online with many providers. You can read materials, answer questions, upload files and talk to your assessor by video or email. The practical side still needs a real workplace, because an NVQ proves that you can do the job. Your assessor must see you do that work or must collect solid proof of it. Some assessors do remote observations by video call, but only when the awarding body allows it for that unit. Before you pay, ask a provider how much is online and how the observations will be done. Ask for the course to be approved by an awarding body, so your certificate will be accepted."
+          }
+        ]
+      },
+      {
+        "id": "levels-difficulty",
+        "label": "Levels & Difficulty",
+        "items": [
+          {
+            "question": "How many levels are in NVQ?",
+            "answer": "NVQs run from Level 1 to Level 7. Level 1 is basic work skills, close to the level of the early years of school study. Level 2 is for people who carry out a range of tasks at work and is often compared to GCSEs. Level 3 is for skilled workers and supervisors and is often compared to A levels. Level 4 and Level 5 are for people with more responsibility, like managers, and are compared to the first stages of higher education. Level 6 is compared to a bachelor's degree and Level 7 to a master's degree. Most people in work study Level 2 or Level 3. The right level depends on your job and what you do each day."
+          },
+          {
+            "question": "Is NVQ level 2 difficult?",
+            "answer": "Level 2 is the easier of the usual NVQ levels. It is close to GCSE standard and is meant for people who do a range of everyday tasks at work, often with some supervision. You must show that you can do the job safely and follow the rules, and you answer questions about why those rules matter. The writing is short, and the language is simple. Most of the proof comes from doing your normal work while your assessor watches. People find it hard only when they have little time, do not keep notes, or leave the work until the end. If you are new to studying, Level 2 is a gentle start. Take it one unit at a time."
+          },
+          {
+            "question": "Is NVQ level 3 difficult?",
+            "answer": "Level 3 is harder than Level 2, but most people who work in the field manage it. It is the same level as A levels, so you must show deeper understanding. You may need to plan your own work, solve problems and guide other people. There is more writing too, with longer answers and reflective accounts that explain your choices. The hard part is rarely the ideas. It is the time. You must collect evidence while you work, keep your portfolio tidy and meet deadlines. If you already do the job well, it is not too hard, and your assessor is there to help. Many learners find Level 3 easy to understand but tiring to organise. Plan each week and ask for feedback often."
+          },
+          {
+            "question": "Is NVQ degree level?",
+            "answer": "Most NVQs are not degree level. Levels 1 to 3 sit below a degree. Level 3 is the same as A levels. Level 4 is compared to the first year of a degree, and Level 5 is compared to the second year, close to a foundation degree or a Higher National Diploma. Level 6 NVQs are compared to a bachelor's degree, and Level 7 NVQs are compared to a master's degree. These levels are not common, and they are mostly in senior management and leadership. An NVQ is different in style too. A degree is about study and ideas, while an NVQ is about proving you can do the job. Check the level on the certificate, because the number matters."
+          },
+          {
+            "question": "Can I go to university with an NVQ level 3?",
+            "answer": "Sometimes. An NVQ Level 3 is at the same level as A levels, so it can open the door to higher education, but it is not a guaranteed pass into every course. Each university sets its own rules. Some accept the NVQ together with other proof, such as an interview, work experience, a good reference or an access course. Courses linked to your work, like nursing, childcare or business, are more likely to accept it. Other courses may ask for A levels, a BTEC or an Access to Higher Education Diploma instead. The safest way is to email the admissions team of the course you want and ask directly. Do this before you begin the NVQ, so you pick the right route."
+          },
+          {
+            "question": "What jobs can you get with NVQ Level 3?",
+            "answer": "The job depends on your subject. In health and social care, Level 3 can lead to roles like senior care worker or support worker with more duties. In childcare, it can lead to work as a nursery practitioner or early years worker. In business administration or customer service, it can lead to team leader or office supervisor jobs. In construction and trades, it can lead to site supervisor or skilled tradesperson roles. In hospitality, you could become a shift supervisor. Level 3 shows an employer that you can work with little supervision and guide others. That often means a better chance of promotion and higher pay. Look at job adverts in your field to see which level employers ask for."
+          }
+        ]
+      },
+      {
+        "id": "cost-duration",
+        "label": "Cost & Duration",
+        "items": [
+          {
+            "question": "How much does NVQ cost?",
+            "answer": "There is no single price, because the cost depends on the level, the subject, the provider and how much support you need. Level 2 usually costs less than Level 3, and the higher levels cost more again. Some training providers charge extra for registration with the awarding body, assessor visits and certificates. Many people never pay the full amount. Employers often pay for staff, and apprenticeships are paid for by the employer and the government. In England, some adults can get funding for certain courses. Before you sign up, ask for the full price in writing and ask what it covers. Check for hidden fees, and compare two or three providers so you pay a fair price."
+          },
+          {
+            "question": "Is NVQ 3 free?",
+            "answer": "It can be, but not for everyone. A Level 3 NVQ is free for some people because of government or employer funding. In England, adults who do not yet have a full Level 3 may qualify for a funded course in certain subjects, and the rules change from time to time. If you are an apprentice, the employer and the government pay the cost, and you earn a wage. Some employers pay for staff to study. If you do not fit one of these groups, you may need to pay a fee. Ask your training provider whether you are eligible, and check the details on the government website before you start. Beware of offers of a free certificate without assessment."
+          },
+          {
+            "question": "How long does an NVQ take?",
+            "answer": "There is no fixed time, because it depends on the level, the subject and how many hours you work. As a rough idea, many learners finish Level 2 in around six months to a year, and Level 3 can take longer, often a year or more. A Level 4 or above can take longer again. You may finish faster if you work full time, because there are more chances to collect evidence. Part-time workers may need longer. Delays happen when assessors are busy or when evidence is missing. Your provider will give you a plan with a target end date when you sign up. Ask how long past learners took, so you have an honest guide."
+          },
+          {
+            "question": "Do NVQ qualifications expire?",
+            "answer": "No, the NVQ itself does not run out. Once you are awarded the certificate, it stays on your record for life. The level stays the same too. However, some jobs need extra papers that do expire. For example, a first aid certificate, a safety card on a building site, or a licence may need to be renewed every few years. Your employer may want to see that your skills are up to date, because rules and tools change. If you have not worked in the field for a long time, a refresher course or some new training can help. Keep your certificate safe, because replacing an old one can take time and cost money."
+          }
+        ]
+      },
+      {
+        "id": "assessment-status",
+        "label": "Assessment & Status",
+        "items": [
+          {
+            "question": "How is an NVQ assessed?",
+            "answer": "An NVQ is assessed over time, while you do your real job. Your assessor uses several methods. They watch you at work, which is called an observation, and they write notes. They look at products of your work, like records, plans or reports. They may ask you questions, either spoken or written, and hold a professional discussion about what you did. Witness statements from colleagues or managers can be used too. You may write reflective accounts to explain your choices. Everything is matched to the unit criteria in your portfolio. A second person, called an internal verifier, checks the assessor's decisions. NVQs are normally marked as pass or not yet competent, and there is no exam grade like A or B."
+          },
+          {
+            "question": "Is an NVQ a qualification?",
+            "answer": "Yes. An NVQ is a real qualification. It is recorded on the Regulated Qualifications Framework, which is the system that sets the level of qualifications in England, Wales and Northern Ireland. It is awarded by approved bodies such as City & Guilds, Pearson, and NCFE, and the quality of the marking is checked. Scotland has a similar award called an SVQ. An NVQ is different from a school qualification because it shows you can do the job, not only that you know the facts. Employers trust it for this reason. You will often see it called an NVQ Diploma now, and it has a level number, like Level 2 or Level 3, that shows how hard it is."
+          },
+          {
+            "question": "Is an NVQ a good qualification?",
+            "answer": "For people who already work, yes. An NVQ is a good choice when you want to prove your skills, get a promotion, move into a supervisor role or meet a job rule. Employers value it because it shows you can do the work, not only talk about it. It lets you learn while you earn. It is less suited to people who want an academic route straight into university, or who are not yet working in the field. Quality depends on the provider, so choose one approved by a known awarding body. Think about what you want next, then check that the NVQ Level and subject match the jobs or courses you plan to apply for."
+          },
+          {
+            "question": "Is NVQ outdated?",
+            "answer": "No, but it has changed. The NVQ name is still used, and many people still gain them, especially in care, childcare, construction, business and hospitality. Over the years the rules were updated, and the old framework was replaced by the Regulated Qualifications Framework in 2015. Many NVQs are now sold as an NVQ Diploma. Apprenticeships have changed, and today many follow new standards, with an end-point assessment at the end. Newer routes like T Levels exist for young people too. Some people think NVQs are old because other routes became popular. Even so, employers still ask for them in job adverts. Check that the NVQ you plan to take is current and regulated before you pay."
+          },
+          {
+            "question": "Which is best, NVQ or diploma?",
+            "answer": "Neither is best for everyone, because they work in different ways. An NVQ is based on your real work. You are assessed at your job, so you need to be working. A classroom diploma, such as a BTEC, mostly happens in a college and uses assignments and tasks, so it suits people who are not yet in work. Be careful, because some NVQs now carry the word Diploma in the title, so the name alone does not tell you the style. Choose an NVQ if you want to prove skills you use daily. Choose a classroom diploma if you want study first, or need an easier route to university. Always check the level and the entry rules."
+          },
+          {
+            "question": "What has replaced NVQ?",
+            "answer": "NVQs have not been fully replaced, but some parts of the system have been. The first change came in 2015, when the Regulated Qualifications Framework replaced the old Qualifications and Credit Framework. After that, many NVQs were renamed as NVQ Diplomas. Apprenticeships moved from frameworks to new standards, where the learner is tested at the end instead of collecting a large portfolio. For young people who want a classroom route, T Levels and BTEC qualifications are common. In Scotland, SVQs are used. So the NVQ name still exists, but in some trades the main route is now an apprenticeship standard. Check with the awarding body or your provider to see what exists in your job area today."
+          }
+        ]
+      },
+      {
+        "id": "certificates-proof",
+        "label": "Certificates & Proof",
+        "items": [
+          {
+            "question": "How to get NVQ 3 certificate?",
+            "answer": "You get your Level 3 certificate after you finish every unit that your NVQ needs. First, complete all the practical evidence and knowledge work with your assessor. Your assessor then checks that each criterion has been met and signs off the units. The training provider's internal quality checker looks at a sample of the work. Next, your provider tells the awarding body that you have finished, which is called claiming the certificate. The awarding body then sends the certificate to your provider or to you. This can take a few weeks. If you finished long ago and lost the paper, contact your provider or the awarding body for a replacement. Keep your Unique Learner Number safe, as it helps them find you."
+          },
+          {
+            "question": "What is an NVQ certificate?",
+            "answer": "An NVQ certificate is the official paper, or digital file, that proves you have finished your NVQ. It is issued by the awarding body, such as City & Guilds, Pearson or NCFE, after your provider confirms you passed. It shows your name, the title of the qualification, the level, the date and a certificate number. Employers, colleges and training bodies use it to check what you can do. Do not confuse it with the qualification itself. The qualification is what you achieved, and the certificate is your proof. Keep the certificate in a safe place and take a clear scan. If it gets lost, your provider or the awarding body can usually send a replacement, though it may cost a fee."
+          },
+          {
+            "question": "How do I get my NVQ certificate online?",
+            "answer": "In most cases you do not apply to the awarding body yourself. You finish the NVQ with your training provider, and the provider claims your certificate. Many awarding bodies now give digital certificates, or let your provider send you a scan. First, contact your provider by email and ask whether an online copy is possible. Have your name, date of birth, course title and Unique Learner Number ready. If the provider has closed, contact the awarding body, such as City & Guilds, Pearson or NCFE. They will tell you how to ask for a copy and what it costs. You can look at your online learner record on the government website, which lists the qualifications you have gained."
+          },
+          {
+            "question": "How do I get proof of my NVQ?",
+            "answer": "The best proof is your NVQ certificate. If you have it, take a clear scan and keep the original safe. If you lost it, ask the training provider that ran the course for a replacement or a letter confirming your result. If the provider has closed, contact the awarding body, such as City & Guilds, Pearson or NCFE, with your name, date of birth, the course name and the year. They may charge a fee. In England you can view your Personal Learning Record online and print a copy of the qualifications listed. Employers often accept a certificate, a result letter or a record check, but ask what they need before you pay for anything."
+          },
+          {
+            "question": "What's the difference between a certificate and a qualification?",
+            "answer": "A qualification is what you earn. It shows that you passed a course or assessment and reached a level, such as an NVQ Level 3 in a subject. A certificate is the document that proves it, issued by the awarding body. So the qualification is the achievement, and the certificate is the evidence. The word is confusing, because some qualifications have Certificate in their title, such as a Level 2 Certificate. That is a size of qualification, and it is usually smaller than a Diploma. If someone asks you for proof, they mean your certificate. If someone asks what you hold, they mean your qualification. Keep both clear when you write a CV."
+          }
+        ]
+      },
+      {
+        "id": "checking-qualifications",
+        "label": "Checking Qualifications",
+        "items": [
+          {
+            "question": "How do I check if I have an NVQ?",
+            "answer": "First, look through old papers for a certificate, a results letter or an email from your provider. These show the title, the level and your Unique Learner Number. If you cannot find them, contact the training provider or the college where you studied. They keep records for years and can tell you if you passed. If that fails, contact the awarding body. In England, you can open your Personal Learning Record on the government website, which lists many qualifications you earned. You will need your details, such as your full name, date of birth and the year you studied. Write the answer down once you find it, and store a copy somewhere safe."
+          },
+          {
+            "question": "How can I check my qualification online?",
+            "answer": "In England, the easiest way is the government's Learner Records Service. You can ask for access to your Personal Learning Record, which lists qualifications from many colleges and awarding bodies. You need an online account, and you may be asked for your Unique Learner Number. Another way is to log in to the website of your awarding body, because several of them allow learners to see their results and certificates. You can email your training provider or college. To check whether a qualification is real and approved, search for it on the Ofqual Register. Not every old or overseas qualification shows up online, so you may still need to contact the awarding body by email."
+          },
+          {
+            "question": "How to check NVQ qualifications?",
+            "answer": "Start with the person's certificate. It shows the awarding body, the title, the level, the date and a certificate number. To check it is real, contact the awarding body with those details, and many of them have an online or email checking service. You can contact the training provider that ran the course. If it is your own record, you can use the government's Learner Records Service to see your Personal Learning Record in England. To check that the qualification itself is approved, look for its name on the Ofqual Register. Do not rely on a photocopy alone. Always ask permission before you check another person, because their details are personal and protected by data rules."
+          },
+          {
+            "question": "How to check if a certificate is original or fake?",
+            "answer": "Look closely first. A real certificate names a known awarding body, the exact qualification title, the level, the date, and a certificate number. Poor printing, spelling mistakes, a missing number or a strange logo are warning signs. Then check it. Contact the awarding body and give them the details. They can confirm if the certificate was issued. You can contact the training provider or college. Check the qualification itself on the Ofqual Register to see that it exists and is regulated. Never trust a photocopy or a screenshot on its own, and be careful with websites that offer instant verification for a fee. Ask the person for permission before you check their papers."
+          },
+          {
+            "question": "How can I check if a qualification is regulated by Ofqual?",
+            "answer": "Use the Ofqual Register, which is a free search tool on the government website. You can search by the qualification title, by the awarding body, or by the qualification number, which looks like three digits, a slash, four digits and another slash, for example 601/1234/5. The result shows whether the qualification is regulated, its level, its size and the awarding body. If it does not appear, it may not be regulated, or it may be an old qualification that has closed. Check the status carefully. A regulated qualification is checked for quality and fits a recognised level. Ask your provider for the qualification number before you pay, so you can search for it yourself."
+          },
+          {
+            "question": "Can you check someone's qualifications?",
+            "answer": "Yes, but only in the right way. Employers, schools and care providers often check qualifications as part of hiring. Ask the person for a copy of their certificate and for their permission to confirm it. Then contact the awarding body or the training provider with the certificate details, and they can say if it is genuine. You can check that the qualification is regulated on the Ofqual Register. Data protection rules mean you cannot look into a private person's records without a good reason, and you should never ask for more details than you need. If someone refuses to give any proof, treat that as a warning and think about whether to go ahead."
+          }
+        ]
+      }
+    ],
     "items": [
       {
         "question": "Is this service specific to NVQ qualifications?",
