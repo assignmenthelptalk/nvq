@@ -85,7 +85,7 @@ const faqItems = faq?.items?.slice(0, 4) ?? [];
         <li><a href="/" class="header__nav-link">Home</a></li>
       </ul>
     </nav>
-    <a href={header.ctaButton.href} class="header__cta">{header.ctaButton.label}</a>
+    <a href={header.ctaButton.href} target="_blank" rel="noopener noreferrer" class="header__cta">{header.ctaButton.label}</a>
   </div>
 </header>
 
@@ -118,7 +118,7 @@ const faqItems = faq?.items?.slice(0, 4) ?? [];
         </div>
       )}
       <p class="page-hero__intro">{page.intro}</p>
-      <a href={header.ctaButton.href} class="page-hero__cta">{header.ctaButton.label} →</a>
+      <a href={header.ctaButton.href} target="_blank" rel="noopener noreferrer" class="page-hero__cta">{header.ctaButton.label} →</a>
     </div>
   </div>
 </section>
@@ -150,7 +150,7 @@ const faqItems = faq?.items?.slice(0, 4) ?? [];
           {page.h2Sections.length > 2 && (
             <div class="inline-cta">
               <p class="inline-cta__text">Need expert help with this topic?</p>
-              <a href={header.ctaButton.href} class="inline-cta__btn">{header.ctaButton.label}</a>
+              <a href={header.ctaButton.href} target="_blank" rel="noopener noreferrer" class="inline-cta__btn">{header.ctaButton.label}</a>
             </div>
           )}
         </>
@@ -164,7 +164,7 @@ const faqItems = faq?.items?.slice(0, 4) ?? [];
         <p class="sidebar-card__text">
           Specialist {header.logoText} writers, on-time delivery, plagiarism-free guarantee.
         </p>
-        <a href={header.ctaButton.href} class="sidebar-card__btn">
+        <a href={header.ctaButton.href} target="_blank" rel="noopener noreferrer" class="sidebar-card__btn">
           {header.ctaButton.label}
         </a>
         <ul class="sidebar-card__trust">

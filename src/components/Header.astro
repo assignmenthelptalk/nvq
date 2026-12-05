@@ -31,7 +31,7 @@ const { logoText, logoHref, navLinks, ctaButton } = Astro.props;
         ))}
       </ul>
     </nav>
-    <a href={ctaButton.href} class="header__cta">{ctaButton.label}</a>
+    <a href={ctaButton.href} target="_blank" rel="noopener noreferrer" class="header__cta">{ctaButton.label}</a>
   </div>
 </header>
 

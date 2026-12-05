@@ -18,7 +18,7 @@ const { heading, subtext, button } = Astro.props;
     <div class="final-cta__inner">
       <h2 class="final-cta__heading">{heading}</h2>
       <p class="final-cta__subtext">{subtext}</p>
-      <a href={button.href} class="final-cta__btn">{button.label}</a>
+      <a href={button.href} target="_blank" rel="noopener noreferrer" class="final-cta__btn">{button.label}</a>
     </div>
   </div>
 </section>
