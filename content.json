@@ -218,6 +218,10 @@
         {
           "title": "NVQ Level 3 Assignment Help",
           "slug": "nvq-level-3-assignment-help"
+        },
+        {
+          "title": "NVQ Portfolio Cross-Referencing",
+          "slug": "nvq-portfolio-cross-referencing"
         }
       ],
       "contextualQuestion": "How does the NVQ sufficiency requirement, that evidence must cover all elements of a unit criterion, not just demonstrate general competence in the subject, define the most common gap between candidates who believe their portfolio is complete and assessors who return it requesting additional evidence?",
@@ -930,6 +934,10 @@
         {
           "title": "NVQ Health and Social Care Assignment Help",
           "slug": "nvq-health-and-social-care-assignment-help"
+        },
+        {
+          "title": "NVQ Portfolio Cross-Referencing",
+          "slug": "nvq-portfolio-cross-referencing"
         }
       ]
     },
@@ -1002,6 +1010,88 @@
           "slug": "nvq-evidence-returned"
         }
       ]
+    },
+    {
+      "slug": "nvq-portfolio-cross-referencing",
+      "tier": 1,
+      "title": "NVQ Portfolio Cross-Referencing",
+      "metaTitle": "NVQ Portfolio Cross-Referencing: Map Evidence to Criteria",
+      "metaDescription": "NVQ portfolio cross-referencing explained: number evidence, map it to unit, element and performance criteria, and avoid returned evidence. Free template.",
+      "h1": "NVQ Portfolio Cross-Referencing: How to Map Every Evidence Piece to Unit Criteria and Prevent Returned Evidence",
+      "intro": "NVQ portfolio cross-referencing is a table that links each piece of evidence to the performance criteria (PCs) it proves, so your assessor can check every criterion without searching the portfolio. A cross-reference grid holds one row per evidence item and 8 columns of detail, and it is the quickest route to a portfolio that is judged complete.",
+      "h2Sections": [
+        {
+          "heading": "What Is NVQ Portfolio Cross-Referencing?",
+          "body": ""
+        },
+        {
+          "heading": "What Columns Does an NVQ Cross-Reference Grid Need?",
+          "body": ""
+        },
+        {
+          "heading": "How to Number Evidence and Map It to Performance Criteria",
+          "body": ""
+        },
+        {
+          "heading": "Worked Example: A Cross-Reference Grid for One Element",
+          "body": ""
+        },
+        {
+          "heading": "How to Check Sufficiency Before You Submit",
+          "body": ""
+        },
+        {
+          "heading": "Common NVQ Cross-Referencing Errors and How to Fix Them",
+          "body": ""
+        },
+        {
+          "heading": "What Should You Do When the Grid Shows a Gap?",
+          "body": ""
+        },
+        {
+          "heading": "Updating Your Cross-Reference Grid After Assessor Feedback",
+          "body": ""
+        },
+        {
+          "heading": "Cross-Referencing in Digital and Paper Portfolios",
+          "body": ""
+        },
+        {
+          "heading": "Writing the Evidence the Grid Says You Are Missing",
+          "body": ""
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "body": ""
+        }
+      ],
+      "relatedPages": [
+        {
+          "title": "NVQ Portfolio Evidence Help",
+          "slug": "nvq-portfolio-evidence-help"
+        },
+        {
+          "title": "NVQ Evidence Returned",
+          "slug": "nvq-evidence-returned"
+        },
+        {
+          "title": "NVQ Personal Statement Writing Help",
+          "slug": "nvq-personal-statement-writing-help"
+        },
+        {
+          "title": "NVQ Reflective Account Writing Help",
+          "slug": "nvq-reflective-account-writing-help"
+        },
+        {
+          "title": "NVQ Witness Testimony Guide",
+          "slug": "nvq-witness-testimony-guide"
+        },
+        {
+          "title": "NVQ Assignment Help",
+          "slug": "nvq-assignment-help"
+        }
+      ],
+      "contextualQuestion": "How does mapping each evidence item to individual performance criteria, rather than to a whole unit, define the sufficiency standard that lets an assessor judge an NVQ portfolio complete without searching it?"
     }
   ]
 }

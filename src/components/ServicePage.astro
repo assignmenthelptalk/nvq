@@ -372,7 +372,8 @@ const faqItems = faq?.items?.slice(0, 4) ?? [];
   :global(.page-article li) { margin-bottom: 0.375rem; }
   :global(.page-article strong) { font-weight: 700; color: var(--color-primary); }
   :global(.page-article a) { color: var(--color-accent-dark); text-decoration: underline; }
-  :global(.page-article table) { width: 100%; border-collapse: collapse; margin-bottom: 1.5rem; font-size: 0.9375rem; }
+  :global(.page-article) { min-width: 0; }
+  :global(.page-article table) { display: block; max-width: 100%; overflow-x: auto; width: 100%; border-collapse: collapse; margin-bottom: 1.5rem; font-size: 0.9375rem; }
   :global(.page-article th),
   :global(.page-article td) { border: 1px solid var(--color-border-light); padding: 0.625rem 0.875rem; text-align: left; }
   :global(.page-article th) { background-color: var(--color-bg-light); font-weight: 700; color: var(--color-primary); }
