@@ -165,6 +165,10 @@
         {
           "title": "How NVQ Assessment Works",
           "slug": "how-nvq-assessment-works"
+        },
+        {
+          "title": "NVQ Online Portfolio Evidence",
+          "slug": "nvq-online-portfolio-evidence"
         }
       ],
       "contextualQuestion": "How does NVQ's competence-based assessment model, where candidates must demonstrate what they can DO through workplace evidence rather than answer academic questions, define the specific portfolio writing challenge that makes NVQ assignment help fundamentally different from academic qualification support?",
@@ -262,6 +266,10 @@
         {
           "title": "How NVQ Assessment Works",
           "slug": "how-nvq-assessment-works"
+        },
+        {
+          "title": "NVQ Online Portfolio Evidence",
+          "slug": "nvq-online-portfolio-evidence"
         }
       ],
       "contextualQuestion": "How does the NVQ sufficiency requirement, that evidence must cover all elements of a unit criterion, not just demonstrate general competence in the subject, define the most common gap between candidates who believe their portfolio is complete and assessors who return it requesting additional evidence?",
@@ -821,6 +829,10 @@
         {
           "title": "NVQ Malpractice",
           "slug": "nvq-malpractice"
+        },
+        {
+          "title": "NVQ Online Portfolio Evidence",
+          "slug": "nvq-online-portfolio-evidence"
         }
       ],
       "contextualQuestion": "How does requiring the witness to specifically identify the candidate's observed competence behaviours against named unit criteria, rather than providing a general character reference, define the evidentiary quality standard that makes an NVQ witness testimony credible for assessor sign-off?",
@@ -1638,6 +1650,10 @@
         {
           "title": "NVQ Level 3 Assignment Help",
           "slug": "nvq-level-3-assignment-help"
+        },
+        {
+          "title": "NVQ Online Portfolio Evidence",
+          "slug": "nvq-online-portfolio-evidence"
         }
       ],
       "contextualQuestion": "How does knowing which role checks each stage of an NVQ, from assessor judgement to internal and external quality assurance, define the standard your portfolio evidence must meet?",
@@ -1645,6 +1661,91 @@
         "src": "/header_how-nvq-assessment-works.webp",
         "alt": "How NVQ Assessment Works",
         "title": "How NVQ Assessment Works",
+        "width": 1200,
+        "height": 400
+      }
+    },
+    {
+      "slug": "nvq-online-portfolio-evidence",
+      "tier": 2,
+      "title": "NVQ Online Portfolio Evidence",
+      "metaTitle": "NVQ Online Portfolio Evidence for Distance Learners",
+      "metaDescription": "NVQ online portfolio evidence: how to upload, organise and authenticate digital evidence, including remote observation and witness testimony.",
+      "h1": "NVQ Online Portfolio Evidence: How to Complete Your NVQ Through Online or Distance Learning",
+      "intro": "NVQ online portfolio evidence follows the same standards as a paper portfolio, and it changes 3 things: you upload evidence to a digital platform, you meet your assessor remotely, and you prove authenticity without a person beside you. Your evidence must still show your own work, mapped to the criteria.",
+      "h2Sections": [
+        {
+          "heading": "What Is NVQ Online Portfolio Evidence?",
+          "body": ""
+        },
+        {
+          "heading": "How Do You Submit Evidence Online?",
+          "body": ""
+        },
+        {
+          "heading": "Which Evidence Formats Do Online Portfolios Accept?",
+          "body": ""
+        },
+        {
+          "heading": "How Does Remote Observation Work?",
+          "body": ""
+        },
+        {
+          "heading": "How to Get a Witness Testimony From a Distance",
+          "body": ""
+        },
+        {
+          "heading": "How to Keep Online Evidence Authentic and Confidential",
+          "body": ""
+        },
+        {
+          "heading": "How Does Online Delivery Change What Your Assessor Sees?",
+          "body": ""
+        },
+        {
+          "heading": "How to Stay Organised and in Contact",
+          "body": ""
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "body": ""
+        }
+      ],
+      "relatedPages": [
+        {
+          "title": "NVQ Portfolio Evidence Help",
+          "slug": "nvq-portfolio-evidence-help"
+        },
+        {
+          "title": "NVQ Portfolio Cross-Referencing",
+          "slug": "nvq-portfolio-cross-referencing"
+        },
+        {
+          "title": "NVQ Witness Testimony Guide",
+          "slug": "nvq-witness-testimony-guide"
+        },
+        {
+          "title": "How NVQ Assessment Works",
+          "slug": "how-nvq-assessment-works"
+        },
+        {
+          "title": "NVQ Malpractice",
+          "slug": "nvq-malpractice"
+        },
+        {
+          "title": "NVQ Evidence Returned",
+          "slug": "nvq-evidence-returned"
+        },
+        {
+          "title": "NVQ Assignment Help",
+          "slug": "nvq-assignment-help"
+        }
+      ],
+      "contextualQuestion": "How does tagging, labelling and explaining each uploaded item define the standard that lets a remote assessor judge online NVQ portfolio evidence as valid, authentic and sufficient?",
+      "headerImage": {
+        "src": "/header_nvq-online-portfolio-evidence.webp",
+        "alt": "NVQ Online Portfolio Evidence",
+        "title": "NVQ Online Portfolio Evidence",
         "width": 1200,
         "height": 400
       }
