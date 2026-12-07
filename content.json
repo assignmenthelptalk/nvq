@@ -161,6 +161,10 @@
         {
           "title": "NVQ Malpractice",
           "slug": "nvq-malpractice"
+        },
+        {
+          "title": "How NVQ Assessment Works",
+          "slug": "how-nvq-assessment-works"
         }
       ],
       "contextualQuestion": "How does NVQ's competence-based assessment model, where candidates must demonstrate what they can DO through workplace evidence rather than answer academic questions, define the specific portfolio writing challenge that makes NVQ assignment help fundamentally different from academic qualification support?",
@@ -254,6 +258,10 @@
         {
           "title": "NVQ Malpractice",
           "slug": "nvq-malpractice"
+        },
+        {
+          "title": "How NVQ Assessment Works",
+          "slug": "how-nvq-assessment-works"
         }
       ],
       "contextualQuestion": "How does the NVQ sufficiency requirement, that evidence must cover all elements of a unit criterion, not just demonstrate general competence in the subject, define the most common gap between candidates who believe their portfolio is complete and assessors who return it requesting additional evidence?",
@@ -1097,6 +1105,10 @@
         {
           "title": "NVQ Malpractice",
           "slug": "nvq-malpractice"
+        },
+        {
+          "title": "How NVQ Assessment Works",
+          "slug": "how-nvq-assessment-works"
         }
       ],
       "headerImage": {
@@ -1533,6 +1545,10 @@
         {
           "title": "NVQ Evidence Returned",
           "slug": "nvq-evidence-returned"
+        },
+        {
+          "title": "How NVQ Assessment Works",
+          "slug": "how-nvq-assessment-works"
         }
       ],
       "contextualQuestion": "How does writing every piece of evidence from your own real practice define the authenticity standard that separates legitimate NVQ support from malpractice?",
@@ -1540,6 +1556,95 @@
         "src": "/header_nvq-malpractice.webp",
         "alt": "NVQ Malpractice",
         "title": "NVQ Malpractice",
+        "width": 1200,
+        "height": 400
+      }
+    },
+    {
+      "slug": "how-nvq-assessment-works",
+      "tier": 2,
+      "title": "How NVQ Assessment Works",
+      "metaTitle": "How NVQ Assessment Works: Assessors and Verification",
+      "metaDescription": "How NVQ assessment works: the assessor's role, 6 stages from enrolment to certificate, assessment methods and internal and external quality assurance.",
+      "h1": "How NVQ Assessment Works: Assessors, Internal Verification, and What to Expect During Portfolio Review",
+      "intro": "How NVQ assessment works comes down to 3 roles and 6 stages: an assessor judges your evidence against the criteria, an internal quality assurer checks the assessor's decisions, and an external quality assurer checks the training provider. You collect evidence of real work, your assessor judges it criterion by criterion, and quality assurance samples those judgements before a certificate is awarded.",
+      "h2Sections": [
+        {
+          "heading": "What Is NVQ Assessment?",
+          "body": ""
+        },
+        {
+          "heading": "Who Is Involved in NVQ Assessment?",
+          "body": ""
+        },
+        {
+          "heading": "What Are the 6 Stages of NVQ Assessment?",
+          "body": ""
+        },
+        {
+          "heading": "Which Assessment Methods Do NVQ Assessors Use?",
+          "body": ""
+        },
+        {
+          "heading": "How Does an Assessor Judge Your Evidence?",
+          "body": ""
+        },
+        {
+          "heading": "How Does NVQ Quality Assurance Work?",
+          "body": ""
+        },
+        {
+          "heading": "How Does Knowing the Process Help You Build a Better Portfolio?",
+          "body": ""
+        },
+        {
+          "heading": "How to Prepare for Each Meeting With Your Assessor",
+          "body": ""
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "body": ""
+        }
+      ],
+      "relatedPages": [
+        {
+          "title": "NVQ Assignment Help",
+          "slug": "nvq-assignment-help"
+        },
+        {
+          "title": "NVQ Portfolio Evidence Help",
+          "slug": "nvq-portfolio-evidence-help"
+        },
+        {
+          "title": "NVQ Portfolio Cross-Referencing",
+          "slug": "nvq-portfolio-cross-referencing"
+        },
+        {
+          "title": "NVQ Witness Testimony Guide",
+          "slug": "nvq-witness-testimony-guide"
+        },
+        {
+          "title": "NVQ Evidence Returned",
+          "slug": "nvq-evidence-returned"
+        },
+        {
+          "title": "NVQ Malpractice",
+          "slug": "nvq-malpractice"
+        },
+        {
+          "title": "NVQ Level 2 Assignment Help",
+          "slug": "nvq-level-2-assignment-help"
+        },
+        {
+          "title": "NVQ Level 3 Assignment Help",
+          "slug": "nvq-level-3-assignment-help"
+        }
+      ],
+      "contextualQuestion": "How does knowing which role checks each stage of an NVQ, from assessor judgement to internal and external quality assurance, define the standard your portfolio evidence must meet?",
+      "headerImage": {
+        "src": "/header_how-nvq-assessment-works.webp",
+        "alt": "How NVQ Assessment Works",
+        "title": "How NVQ Assessment Works",
         "width": 1200,
         "height": 400
       }
