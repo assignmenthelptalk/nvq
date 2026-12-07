@@ -157,6 +157,10 @@
         {
           "title": "NVQ Childcare Assignment Help",
           "slug": "nvq-childcare-assignment-help"
+        },
+        {
+          "title": "NVQ Malpractice",
+          "slug": "nvq-malpractice"
         }
       ],
       "contextualQuestion": "How does NVQ's competence-based assessment model, where candidates must demonstrate what they can DO through workplace evidence rather than answer academic questions, define the specific portfolio writing challenge that makes NVQ assignment help fundamentally different from academic qualification support?",
@@ -246,6 +250,10 @@
         {
           "title": "NVQ Childcare Assignment Help",
           "slug": "nvq-childcare-assignment-help"
+        },
+        {
+          "title": "NVQ Malpractice",
+          "slug": "nvq-malpractice"
         }
       ],
       "contextualQuestion": "How does the NVQ sufficiency requirement, that evidence must cover all elements of a unit criterion, not just demonstrate general competence in the subject, define the most common gap between candidates who believe their portfolio is complete and assessors who return it requesting additional evidence?",
@@ -801,6 +809,10 @@
         {
           "title": "NVQ Reflective Account Writing Help",
           "slug": "nvq-reflective-account-writing-help"
+        },
+        {
+          "title": "NVQ Malpractice",
+          "slug": "nvq-malpractice"
         }
       ],
       "contextualQuestion": "How does requiring the witness to specifically identify the candidate's observed competence behaviours against named unit criteria, rather than providing a general character reference, define the evidentiary quality standard that makes an NVQ witness testimony credible for assessor sign-off?",
@@ -1081,6 +1093,10 @@
         {
           "title": "NVQ Portfolio Cross-Referencing",
           "slug": "nvq-portfolio-cross-referencing"
+        },
+        {
+          "title": "NVQ Malpractice",
+          "slug": "nvq-malpractice"
         }
       ],
       "headerImage": {
@@ -1443,6 +1459,87 @@
         "src": "/header_nvq-customer-service-assignment-help.webp",
         "alt": "NVQ Customer Service Assignment Help",
         "title": "NVQ Customer Service Assignment Help",
+        "width": 1200,
+        "height": 400
+      }
+    },
+    {
+      "slug": "nvq-malpractice",
+      "tier": 2,
+      "title": "NVQ Malpractice",
+      "metaTitle": "NVQ Malpractice: What Counts and What Support Is Allowed",
+      "metaDescription": "NVQ malpractice explained: what awarding bodies treat as malpractice, what support is allowed, and how to keep your portfolio evidence your own.",
+      "h1": "NVQ Malpractice: What Awarding Bodies Allow and What Counts as Malpractice in Portfolio Evidence",
+      "intro": "NVQ malpractice covers 7 common examples of actions that give you an unfair advantage or damage the integrity of your assessment, and the rule behind all of them is simple: your portfolio evidence must be your own work. Awarding bodies treat evidence that someone else wrote, or that you invented or altered, as a serious breach.",
+      "h2Sections": [
+        {
+          "heading": "What Does NVQ Malpractice Mean?",
+          "body": ""
+        },
+        {
+          "heading": "What Counts as NVQ Malpractice?",
+          "body": ""
+        },
+        {
+          "heading": "What Support Is Allowed and What Is Not?",
+          "body": ""
+        },
+        {
+          "heading": "Why Authenticity Matters and How Assessors Check It",
+          "body": ""
+        },
+        {
+          "heading": "What Are the Consequences of Malpractice?",
+          "body": ""
+        },
+        {
+          "heading": "How to Keep Your Portfolio Evidence Your Own",
+          "body": ""
+        },
+        {
+          "heading": "How Does the Malpractice Boundary Connect to Returned Evidence?",
+          "body": ""
+        },
+        {
+          "heading": "What to Do If You Are Accused or Unsure",
+          "body": ""
+        },
+        {
+          "heading": "Frequently Asked Questions",
+          "body": ""
+        }
+      ],
+      "relatedPages": [
+        {
+          "title": "NVQ Assignment Help",
+          "slug": "nvq-assignment-help"
+        },
+        {
+          "title": "NVQ Portfolio Evidence Help",
+          "slug": "nvq-portfolio-evidence-help"
+        },
+        {
+          "title": "NVQ Personal Statement Writing Help",
+          "slug": "nvq-personal-statement-writing-help"
+        },
+        {
+          "title": "NVQ Reflective Account Writing Help",
+          "slug": "nvq-reflective-account-writing-help"
+        },
+        {
+          "title": "NVQ Witness Testimony Guide",
+          "slug": "nvq-witness-testimony-guide"
+        },
+        {
+          "title": "NVQ Evidence Returned",
+          "slug": "nvq-evidence-returned"
+        }
+      ],
+      "contextualQuestion": "How does writing every piece of evidence from your own real practice define the authenticity standard that separates legitimate NVQ support from malpractice?",
+      "headerImage": {
+        "src": "/header_nvq-malpractice.webp",
+        "alt": "NVQ Malpractice",
+        "title": "NVQ Malpractice",
         "width": 1200,
         "height": 400
       }
